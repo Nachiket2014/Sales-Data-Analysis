@@ -1,0 +1,60 @@
+Country/Region,State/Province,Total_Sales,Total_Profit,Total_Orders
+Canada,Alberta,11460.186,2236.1577999999995,8
+Canada,British Columbia,2714.236,98.0331999999999,12
+Canada,Manitoba,1930.782,158.94449999999995,4
+Canada,New Brunswick,169.27200000000002,-55.6062,5
+Canada,Newfoundland and Labrador,316.96000000000004,115.8472,3
+Canada,Nova Scotia,323.784,-27.939000000000007,5
+Canada,Ontario,6330.24,1870.6332,16
+Canada,Prince Edward Island,1084.892,329.9578,3
+Canada,Quebec,3525.03,972.7443000000001,32
+Canada,Saskatchewan,132.398,28.539999999999996,2
+United States,Alabama,18549.4,5378.5295,32
+United States,Arizona,33748.266,-3491.636500000001,104
+United States,Arkansas,10320.71,3642.6286,25
+United States,California,438343.7785,72512.8899,975
+United States,Colorado,28668.025,-6154.250500000002,73
+United States,Connecticut,11820.707,3073.9902,41
+United States,Delaware,27295.129,9932.1522,43
+United States,District of Columbia,2865.02,1059.5892999999999,4
+United States,Florida,88218.38100000001,-2946.1088000000036,192
+United States,Georgia,49095.84,16250.0433,91
+United States,Idaho,4361.174,818.7311,10
+United States,Illinois,76264.091,-9462.709100000004,265
+United States,Indiana,52698.979999999996,18199.0964,68
+United States,Iowa,4522.33,1157.1405,15
+United States,Kansas,2914.31,836.4434999999999,14
+United States,Kentucky,32478.17,9826.5515,57
+United States,Louisiana,6838.5599999999995,1862.2561,19
+United States,Maine,1270.53,454.48619999999994,3
+United States,Maryland,23705.523,7031.1788,46
+United States,Massachusetts,25359.272,5969.1185,58
+United States,Michigan,72229.804,23359.9379,111
+United States,Minnesota,28672.920000000002,10541.6722,42
+United States,Mississippi,9540.119999999999,2735.5773,23
+United States,Missouri,21365.72,6217.9587,29
+United States,Montana,5589.352,1833.3284999999998,8
+United States,Nebraska,4183.87,1233.0423999999998,19
+United States,Nevada,15059.502,3199.8938999999996,22
+United States,New Hampshire,7292.523999999999,1706.5028,17
+United States,New Jersey,33910.982,9156.9151,56
+United States,New Mexico,4534.012,1093.9883,20
+United States,New York,301960.411,72115.11379999999,536
+United States,North Carolina,53293.612,-6915.384700000001,132
+United States,North Dakota,891.53,216.59069999999997,1
+United States,Ohio,75588.23,-17132.035400000004,225
+United States,Oklahoma,19672.59,4848.772,33
+United States,Oregon,17431.15,-1190.4705,56
+United States,Pennsylvania,112465.582,-15041.751100000003,270
+United States,Rhode Island,21119.076,7040.0061,23
+United States,South Carolina,8443.07,1753.5526,18
+United States,South Dakota,1315.56,394.8283,5
+United States,Tennessee,28062.533000000003,-4868.9955,86
+United States,Texas,167390.37099999998,-24528.228200000012,468
+United States,Utah,11220.056,2546.5335,26
+United States,Vermont,8724.34,2177.3184,5
+United States,Virginia,68768.45,18154.892999999996,110
+United States,Washington,135221.448,32970.3632,244
+United States,West Virginia,1209.8239999999998,185.9216,2
+United States,Wisconsin,30136.4,7940.161099999999,50
+United States,Wyoming,1603.1360000000002,100.19599999999997,1

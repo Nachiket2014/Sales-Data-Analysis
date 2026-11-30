@@ -1,0 +1,609 @@
+Country/Region,State/Province,City,Total_Sales,Total_Profit,Total_Orders
+Canada,Alberta,Calgary,10971.506000000001,2135.0733999999998,8
+Canada,Alberta,Edmonton,488.68,101.08439999999999,2
+Canada,British Columbia,Vancouver,2714.236,98.0331999999999,12
+Canada,Manitoba,Winnipeg,1930.782,158.94449999999995,4
+Canada,New Brunswick,Moncton,169.27200000000002,-55.6062,5
+Canada,Newfoundland and Labrador,St. John's,316.96000000000004,115.8472,3
+Canada,Nova Scotia,Halifax,323.784,-27.939000000000007,5
+Canada,Ontario,Toronto,6330.24,1870.6332,16
+Canada,Prince Edward Island,Charlottetown,1084.892,329.9578,3
+Canada,Quebec,Montreal,2926.702,1012.9785,25
+Canada,Quebec,Quebec City,598.328,-40.23419999999999,7
+Canada,Saskatchewan,Regina,132.398,28.539999999999996,2
+United States,Alabama,Auburn,1766.8300000000002,452.6071,3
+United States,Alabama,Decatur,3374.82,1000.0881,7
+United States,Alabama,Florence,1997.3500000000001,248.65890000000002,3
+United States,Alabama,Hoover,525.85,18.71730000000001,2
+United States,Alabama,Huntsville,1665.09,632.4513999999999,6
+United States,Alabama,Mobile,5462.99,2175.8292,4
+United States,Alabama,Montgomery,3722.73,834.6571,6
+United States,Alabama,Tuscaloosa,33.74,15.5204,1
+United States,Arizona,Avondale,946.808,76.16899999999991,3
+United States,Arizona,Bullhead City,22.288000000000004,6.723199999999999,1
+United States,Arizona,Chandler,225.827,-25.75890000000001,5
+United States,Arizona,Gilbert,4172.3820000000005,138.25299999999987,5
+United States,Arizona,Glendale,2917.8650000000002,182.85979999999995,13
+United States,Arizona,Mesa,3855.19,-424.1444000000001,13
+United States,Arizona,Peoria,1273.4920000000002,-9.867600000000081,4
+United States,Arizona,Phoenix,10567.852,-2927.7027000000003,28
+United States,Arizona,Scottsdale,1466.307,-89.48790000000001,7
+United States,Arizona,Sierra Vista,76.072,16.828099999999996,2
+United States,Arizona,Tempe,1070.3020000000001,95.44959999999995,6
+United States,Arizona,Tucson,6313.0160000000005,-64.96680000000029,13
+United States,Arizona,Yuma,840.8650000000001,-465.99089999999995,4
+United States,Arkansas,Conway,301.96,45.29399999999998,1
+United States,Arkansas,Fayetteville,3538.2599999999998,1613.1274,7
+United States,Arkansas,Hot Springs,245.82999999999998,62.0838,2
+United States,Arkansas,Jonesboro,2915.32,801.1112999999999,5
+United States,Arkansas,Little Rock,2407.48,867.4251,5
+United States,Arkansas,Pine Bluff,212.91000000000003,70.20479999999999,1
+United States,Arkansas,Rogers,40.410000000000004,18.5886,1
+United States,Arkansas,Springdale,4.3,1.4189999999999996,1
+United States,Arkansas,Texarkana,654.24,163.3746,2
+United States,California,Anaheim,7390.45,1067.8112,7
+United States,California,Antioch,19.44,9.3312,1
+United States,California,Apple Valley,1915.0810000000001,283.6183999999999,3
+United States,California,Bakersfield,1377.29,187.92470000000003,8
+United States,California,Brentwood,5079.434,1213.9267999999997,5
+United States,California,Burbank,3247.1580000000004,764.5337999999998,1
+United States,California,Camarillo,1467.5175000000002,158.79559999999987,2
+United States,California,Chico,2050.1780000000003,205.12539999999984,3
+United States,California,Chula Vista,1041.6200000000001,248.43459999999996,3
+United States,California,Citrus Heights,129.39000000000001,54.34380000000001,1
+United States,California,Coachella,163.55,47.1736,1
+United States,California,Concord,2602.9280000000003,282.4208,6
+United States,California,Costa Mesa,1373.31,263.6317,4
+United States,California,Danville,1158.882,282.44049999999993,1
+United States,California,Davis,32.400000000000006,15.552000000000001,1
+United States,California,Dublin,22.0,1.375,1
+United States,California,El Cajon,865.616,52.687200000000004,2
+United States,California,Encinitas,305.49600000000004,9.821399999999992,1
+United States,California,Escondido,94.548,27.752999999999993,3
+United States,California,Fairfield,1435.96,106.98359999999995,1
+United States,California,Fresno,7888.5285,948.2681,11
+United States,California,Hesperia,1213.1715,98.52689999999994,3
+United States,California,Huntington Beach,2527.82,880.0392,5
+United States,California,Inglewood,2986.592,931.9469999999999,2
+United States,California,La Mesa,367.53,114.38699999999996,1
+United States,California,La Quinta,46.32,18.0648,1
+United States,California,Laguna Niguel,290.983,41.981499999999976,3
+United States,California,Lake Elsinore,283.92,17.74500000000002,1
+United States,California,Lake Forest,1625.536,327.53139999999985,2
+United States,California,Lakewood,1583.6830000000002,43.96239999999988,5
+United States,California,Lancaster,477.444,79.43719999999998,4
+United States,California,Lodi,136.98,44.4858,2
+United States,California,Long Beach,4593.126,780.4659999999997,10
+United States,California,Los Angeles,169320.27300000002,28948.145099999994,371
+United States,California,Manteca,452.18199999999996,172.23579999999998,2
+United States,California,Mission Viejo,775.986,151.06449999999998,3
+United States,California,Modesto,326.15000000000003,19.942999999999984,3
+United States,California,Montebello,27.88,3.903200000000002,1
+United States,California,Moreno Valley,1262.4660000000001,353.63009999999997,5
+United States,California,Morgan Hill,545.01,7.845999999999979,1
+United States,California,Murrieta,484.65000000000003,92.08350000000002,1
+United States,California,Oakland,3585.4500000000003,463.6558999999998,11
+United States,California,Oceanside,277.58,86.47059999999999,4
+United States,California,Ontario,283.92,-46.13700000000003,1
+United States,California,Oxnard,1558.1000000000001,346.45769999999993,4
+United States,California,Pasadena,4112.688,429.97689999999983,11
+United States,California,Pico Rivera,145.9,62.736999999999995,1
+United States,California,Pomona,1482.5020000000002,150.29899999999995,5
+United States,California,Rancho Cucamonga,231.852,73.7442,4
+United States,California,Redding,333.576,25.018199999999993,1
+United States,California,Redlands,2891.021,454.1555999999999,4
+United States,California,Redondo Beach,1959.803,176.42889999999994,3
+United States,California,Redwood City,41.904,14.142599999999996,1
+United States,California,Riverside,1944.246,374.7296,9
+United States,California,Roseville,734.7760000000001,316.94499999999994,7
+United States,California,Sacramento,7311.278,2069.6859,8
+United States,California,Salinas,580.634,254.8203,3
+United States,California,San Bernardino,979.3,69.98199999999994,4
+United States,California,San Clemente,90.05799999999999,42.5419,1
+United States,California,San Diego,47041.235,6171.006199999998,84
+United States,California,San Francisco,106574.80900000001,16393.126399999997,253
+United States,California,San Gabriel,2061.0099999999998,290.8953,1
+United States,California,San Jose,6071.229,1216.0579,20
+United States,California,San Luis Obispo,3.62,1.1945999999999999,1
+United States,California,San Mateo,75.17999999999999,35.334599999999995,1
+United States,California,Santa Ana,3366.3100000000004,836.7464999999999,8
+United States,California,Santa Barbara,4289.234,457.2858000000001,5
+United States,California,Santa Clara,222.192,76.0016,3
+United States,California,Santa Maria,115.44,30.0144,1
+United States,California,Stockton,489.16,191.52479999999997,3
+United States,California,Sunnyvale,215.976,-2.6997000000000355,1
+United States,California,Temecula,808.6660000000002,101.88689999999997,1
+United States,California,Thousand Oaks,238.804,99.91400000000002,4
+United States,California,Torrance,3132.2679999999996,545.151,2
+United States,California,Vacaville,423.28,110.05279999999999,1
+United States,California,Vallejo,1221.41,336.03550000000007,3
+United States,California,Visalia,318.78000000000003,88.0478,2
+United States,California,Westminster,3826.646,763.6886000000001,4
+United States,California,Woodland,264.66200000000003,33.384800000000006,2
+United States,California,Yucaipa,50.8,13.208000000000002,1
+United States,Colorado,Arvada,503.40000000000003,59.85559999999998,1
+United States,Colorado,Aurora,4083.51,-797.0190000000002,15
+United States,Colorado,Broomfield,793.504,62.444999999999936,2
+United States,Colorado,Colorado Springs,3694.009,-956.6841000000002,9
+United States,Colorado,Commerce City,146.352,-32.9292,1
+United States,Colorado,Denver,9262.906,-19.846000000000494,15
+United States,Colorado,Englewood,124.056,13.7547,1
+United States,Colorado,Fort Collins,935.2520000000001,-252.69259999999997,5
+United States,Colorado,Greeley,30.352,10.3614,1
+United States,Colorado,Littleton,72.29400000000001,-98.80179999999999,1
+United States,Colorado,Longmont,915.088,34.82519999999992,2
+United States,Colorado,Louisville,5070.416000000001,-3406.209500000001,12
+United States,Colorado,Loveland,16.752000000000002,6.072600000000001,1
+United States,Colorado,Parker,874.3080000000001,33.04269999999999,1
+United States,Colorado,Pueblo,1686.938,-900.9719,4
+United States,Colorado,Thornton,458.888,90.54639999999999,2
+United States,Connecticut,Bristol,814.58,208.15670000000003,3
+United States,Connecticut,Fairfield,3581.337,832.2161,10
+United States,Connecticut,Manchester,2126.28,600.5054,4
+United States,Connecticut,Meriden,1550.68,470.22120000000007,5
+United States,Connecticut,Middletown,972.66,119.4064,6
+United States,Connecticut,Milford,961.74,319.054,3
+United States,Connecticut,Norwich,414.03999999999996,164.08960000000002,4
+United States,Connecticut,Shelton,73.33,21.405299999999997,1
+United States,Connecticut,Waterbury,1326.06,338.93549999999993,5
+United States,Delaware,Dover,449.12,116.131,6
+United States,Delaware,Newark,20292.11,8040.9489,28
+United States,Delaware,Wilmington,6553.899,1775.0722999999998,9
+United States,District of Columbia,Washington,2865.02,1059.5892999999999,4
+United States,Florida,Apopka,904.5540000000002,54.363399999999935,3
+United States,Florida,Boca Raton,63.008,-22.645599999999995,2
+United States,Florida,Boynton Beach,469.58500000000004,50.6615,4
+United States,Florida,Coral Gables,64.24799999999999,22.3578,1
+United States,Florida,Coral Springs,824.992,18.556800000000017,4
+United States,Florida,Daytona Beach,272.3315,-52.333999999999996,2
+United States,Florida,Delray Beach,242.536,29.054199999999994,2
+United States,Florida,Deltona,893.2399999999999,122.13439999999997,4
+United States,Florida,Fort Lauderdale,4910.4285,-167.0863000000002,11
+United States,Florida,Hialeah,2197.949,-177.80249999999995,9
+United States,Florida,Hollywood,1070.4740000000002,108.20119999999999,8
+United States,Florida,Homestead,132.552,22.3291,2
+United States,Florida,Jacksonville,38211.525,-2005.5182000000027,36
+United States,Florida,Jupiter,2.064,0.15480000000000005,1
+United States,Florida,Kissimmee,751.984,84.59819999999988,1
+United States,Florida,Lakeland,5606.8865000000005,-188.63650000000038,6
+United States,Florida,Margate,15.552000000000003,2.332799999999999,1
+United States,Florida,Melbourne,95.616,9.56160000000001,1
+United States,Florida,Miami,8553.138500000001,-1163.5638999999999,32
+United States,Florida,Miramar,1531.192,32.28099999999991,3
+United States,Florida,North Miami,22.128000000000004,3.0798,2
+United States,Florida,Orlando,1740.08,377.7252999999999,6
+United States,Florida,Ormond Beach,2.8080000000000007,-1.9656000000000002,1
+United States,Florida,Palm Coast,274.428,17.6552,3
+United States,Florida,Pembroke Pines,1714.3755,-72.44910000000002,4
+United States,Florida,Pensacola,2.2140000000000004,-1.4760000000000004,1
+United States,Florida,Plantation,1436.836,12.039099999999943,3
+United States,Florida,Pompano Beach,90.44,15.0065,2
+United States,Florida,Port Saint Lucie,248.95000000000002,4.449000000000002,3
+United States,Florida,Saint Petersburg,1690.7920000000001,151.98229999999995,6
+United States,Florida,Sanford,225.54600000000002,-11.827200000000037,1
+United States,Florida,Tallahassee,7250.669000000001,392.71160000000003,9
+United States,Florida,Tamarac,1413.5100000000002,-351.8960999999999,2
+United States,Florida,Tampa,5150.4205,-291.75260000000014,13
+United States,Florida,West Palm Beach,141.32800000000003,31.609199999999998,3
+United States,Georgia,Athens,1720.81,479.32210000000003,5
+United States,Georgia,Atlanta,17197.84,6993.6629,17
+United States,Georgia,Columbus,14845.05,4104.1219,40
+United States,Georgia,East Point,268.4,102.01379999999999,1
+United States,Georgia,Macon,364.01,144.8535,4
+United States,Georgia,Marietta,2938.62,512.1456,3
+United States,Georgia,Roswell,6652.320000000001,2427.4352999999996,9
+United States,Georgia,Sandy Springs,1997.03,520.5890999999998,4
+United States,Georgia,Smyrna,2390.31,807.3319,5
+United States,Georgia,Warner Robins,434.79999999999995,53.68839999999999,2
+United States,Georgia,Woodstock,286.65000000000003,104.87879999999998,1
+United States,Idaho,Boise,1094.47,221.9373,3
+United States,Idaho,Caldwell,455.63199999999995,58.69659999999997,1
+United States,Idaho,Lewiston,9.584000000000001,3.3543999999999996,1
+United States,Idaho,Meridian,307.74,87.22199999999995,1
+United States,Idaho,Pocatello,1344.942,181.35589999999996,3
+United States,Idaho,Twin Falls,1148.8059999999998,266.16490000000005,1
+United States,Illinois,Arlington Heights,14.111999999999998,1.2348000000000008,1
+United States,Illinois,Aurora,6964.416,-1817.4160000000006,19
+United States,Illinois,Bloomington,963.94,-432.12830000000014,6
+United States,Illinois,Bolingbrook,218.308,-4.661000000000023,3
+United States,Illinois,Buffalo Grove,831.399,-89.64780000000006,2
+United States,Illinois,Carol Stream,1305.81,-39.86830000000013,1
+United States,Illinois,Champaign,151.96,-182.35200000000003,1
+United States,Illinois,Chicago,46289.311,-3781.628100000002,167
+United States,Illinois,Danville,43.37199999999999,-69.39520000000003,1
+United States,Illinois,Decatur,3169.473,-311.03250000000037,9
+United States,Illinois,Des Plaines,1493.212,-236.76740000000007,2
+United States,Illinois,Elmhurst,891.6279999999999,-212.13210000000004,2
+United States,Illinois,Evanston,1753.799,411.8837999999999,3
+United States,Illinois,Frankfort,97.632,-26.05600000000002,2
+United States,Illinois,Freeport,215.82,-127.44980000000002,2
+United States,Illinois,Glenview,158.376,13.857900000000008,1
+United States,Illinois,Highland Park,2035.096,-169.94060000000002,3
+United States,Illinois,Naperville,1288.3029999999999,-146.53240000000008,5
+United States,Illinois,Normal,366.74399999999997,-110.02320000000003,1
+United States,Illinois,Orland Park,339.96000000000004,67.99199999999996,1
+United States,Illinois,Oswego,321.97799999999995,-536.1276000000001,1
+United States,Illinois,Park Ridge,541.144,-287.00139999999993,2
+United States,Illinois,Peoria,375.5,-63.0351,3
+United States,Illinois,Quincy,330.28400000000005,49.10189999999998,6
+United States,Illinois,Rockford,2976.516,-1191.1174,7
+United States,Illinois,Romeoville,8.951999999999998,-14.770800000000001,1
+United States,Illinois,Saint Charles,1388.71,216.63979999999992,3
+United States,Illinois,Skokie,111.656,-47.21740000000001,4
+United States,Illinois,Tinley Park,22.288,-8.915199999999999,1
+United States,Illinois,Wheeling,737.142,-293.31780000000003,2
+United States,Illinois,Woodstock,857.25,-24.8859000000001,3
+United States,Indiana,Bloomington,603.8,182.77329999999998,4
+United States,Indiana,Columbus,7523.21,2377.8947,13
+United States,Indiana,Elkhart,171.43,16.672099999999997,1
+United States,Indiana,Greenwood,1665.0500000000002,471.73220000000003,2
+United States,Indiana,Indianapolis,9262.57,2721.1708,11
+United States,Indiana,La Porte,1021.34,224.51299999999992,3
+United States,Indiana,Lafayette,19255.109999999997,8957.330299999998,6
+United States,Indiana,Lawrence,1545.13,532.743,6
+United States,Indiana,Mishawaka,776.24,96.59199999999993,2
+United States,Indiana,New Albany,209.54999999999998,73.35289999999998,1
+United States,Indiana,New Castle,84.61,23.083900000000003,1
+United States,Indiana,Noblesville,3091.1800000000003,353.313,2
+United States,Indiana,Portage,16.28,6.5120000000000005,1
+United States,Indiana,Richmond,6235.15,1881.8619999999996,14
+United States,Indiana,South Bend,1238.33,279.5512,1
+United States,Iowa,Cedar Rapids,278.4,80.73599999999998,1
+United States,Iowa,Des Moines,2008.84,360.40090000000004,5
+United States,Iowa,Dubuque,1687.3,477.6744,2
+United States,Iowa,Iowa City,9.99,4.4955,1
+United States,Iowa,Marion,358.36,164.2909,3
+United States,Iowa,Urbandale,149.12,57.71799999999999,2
+United States,Iowa,Waterloo,30.32,11.8248,1
+United States,Kansas,Garden City,312.38,90.6259,3
+United States,Kansas,Manhattan,273.96,10.958399999999983,1
+United States,Kansas,Olathe,895.79,207.41079999999997,2
+United States,Kansas,Overland Park,606.91,203.52179999999998,3
+United States,Kansas,Wichita,825.27,323.9266,5
+United States,Kentucky,Bowling Green,140.81,39.4268,1
+United States,Kentucky,Florence,4559.8,1837.3540999999996,4
+United States,Kentucky,Georgetown,1786.42,402.76000000000005,3
+United States,Kentucky,Henderson,15661.01,4518.8169,17
+United States,Kentucky,Louisville,5060.32,1395.3252,15
+United States,Kentucky,Murray,264.62,94.4658,2
+United States,Kentucky,Owensboro,71.18,27.642799999999998,2
+United States,Kentucky,Richmond,4934.01,1510.7599,13
+United States,Louisiana,Bossier City,1417.18,336.96079999999995,2
+United States,Louisiana,Kenner,89.32000000000001,19.797600000000003,1
+United States,Louisiana,Lafayette,3027.2799999999997,708.4441,8
+United States,Louisiana,Lake Charles,547.41,241.2558,2
+United States,Louisiana,Monroe,1757.37,555.7977999999999,6
+United States,Maine,Bangor,1164.4499999999998,422.2204,2
+United States,Maine,Lewiston,106.08000000000001,32.2658,1
+United States,Maryland,Baltimore,6156.842000000001,1676.198,21
+United States,Maryland,Clinton,5514.251,1274.2421,10
+United States,Maryland,Columbia,10962.35,3775.2236999999996,9
+United States,Maryland,Gaithersburg,405.91999999999996,105.54099999999998,1
+United States,Maryland,Hagerstown,43.8,20.586,1
+United States,Maryland,Laurel,152.59,46.17329999999998,1
+United States,Maryland,Rockville,469.77,133.2147,3
+United States,Massachusetts,Andover,435.85,124.18860000000002,1
+United States,Massachusetts,Beverly,2583.1899999999996,654.9193999999998,1
+United States,Massachusetts,Cambridge,502.09000000000003,173.7276,3
+United States,Massachusetts,Everett,5661.878,1360.0809000000002,8
+United States,Massachusetts,Franklin,5534.558999999999,464.6287,9
+United States,Massachusetts,Holyoke,301.96,60.391999999999996,1
+United States,Massachusetts,Lawrence,4265.66,1417.0477999999998,14
+United States,Massachusetts,Leominster,217.49,79.5016,2
+United States,Massachusetts,Lowell,3566.76,947.8909999999997,6
+United States,Massachusetts,Malden,228.38,31.169199999999993,2
+United States,Massachusetts,Marlborough,206.64,67.60679999999999,1
+United States,Massachusetts,New Bedford,75.38,31.139399999999995,2
+United States,Massachusetts,Quincy,946.175,297.98889999999994,5
+United States,Massachusetts,Revere,833.26,258.8366,3
+United States,Michigan,Ann Arbor,889.2729999999999,228.91579999999993,2
+United States,Michigan,Canton,818.1300000000001,149.2776,2
+United States,Michigan,Dearborn,1603.31,467.3864,2
+United States,Michigan,Dearborn Heights,1051.57,140.8905,2
+United States,Michigan,Detroit,39047.834,12274.979,50
+United States,Michigan,Grand Rapids,261.53,106.3657,4
+United States,Michigan,Holland,137.86,66.6588,2
+United States,Michigan,Jackson,15420.036,5525.1992,14
+United States,Michigan,Lansing,1610.286,412.87339999999995,3
+United States,Michigan,Lincoln Park,387.602,68.36910000000002,2
+United States,Michigan,Midland,5291.512000000001,2293.6828,5
+United States,Michigan,Mount Pleasant,17.14,6.170400000000001,1
+United States,Michigan,Oak Park,580.8599999999999,151.0236,1
+United States,Michigan,Rochester Hills,132.52,54.333200000000005,1
+United States,Michigan,Roseville,638.33,268.9149,4
+United States,Michigan,Royal Oak,35.34,16.9632,2
+United States,Michigan,Saginaw,19.76,8.2992,1
+United States,Michigan,Sterling Heights,110.03999999999999,33.0676,3
+United States,Michigan,Taylor,353.7,44.868199999999995,3
+United States,Michigan,Trenton,1765.195,652.0998,4
+United States,Michigan,Westland,2057.976,389.59950000000003,3
+United States,Minnesota,Apple Valley,137.94,8.970599999999989,2
+United States,Minnesota,Coon Rapids,503.13,136.45319999999998,1
+United States,Minnesota,Cottage Grove,144.35999999999999,54.796800000000005,1
+United States,Minnesota,Eagan,214.28,87.0338,3
+United States,Minnesota,Lakeville,4260.95,1346.6020999999998,5
+United States,Minnesota,Maple Grove,882.87,385.01009999999997,2
+United States,Minnesota,Minneapolis,16870.54,6824.5846,13
+United States,Minnesota,Moorhead,543.86,101.41059999999996,2
+United States,Minnesota,Rochester,767.17,238.68879999999996,6
+United States,Minnesota,Roseville,2215.52,667.5271999999999,2
+United States,Minnesota,Saint Cloud,1331.8200000000002,469.6139999999999,1
+United States,Minnesota,Saint Paul,192.82999999999998,24.8842,2
+United States,Minnesota,Woodbury,607.65,196.09619999999995,2
+United States,Mississippi,Gulfport,166.5,77.5761,3
+United States,Mississippi,Hattiesburg,1350.2,468.89020000000005,2
+United States,Mississippi,Jackson,6568.03,1776.2208,16
+United States,Mississippi,Southaven,1455.3899999999999,412.89020000000005,2
+United States,Missouri,Columbia,2990.04,1106.7719,3
+United States,Missouri,Gladstone,164.34,52.58879999999999,1
+United States,Missouri,Independence,1577.94,757.4112,1
+United States,Missouri,Jefferson City,86.62,8.661999999999992,1
+United States,Missouri,Kirkwood,241.34,47.1344,1
+United States,Missouri,Saint Charles,270.94,94.84359999999998,3
+United States,Missouri,Saint Louis,285.96000000000004,98.5541,4
+United States,Missouri,Saint Peters,697.16,146.40359999999998,1
+United States,Missouri,Springfield,15051.38,3905.5890999999997,14
+United States,Montana,Billings,8.288,2.693599999999999,1
+United States,Montana,Bozeman,43.66,20.8106,1
+United States,Montana,Great Falls,4605.58,1582.7070999999999,3
+United States,Montana,Helena,443.84000000000003,74.62219999999995,2
+United States,Montana,Missoula,487.98400000000004,152.49499999999998,1
+United States,Nebraska,Fremont,352.40999999999997,134.9308,5
+United States,Nebraska,Grand Island,15.96,7.98,1
+United States,Nebraska,Norfolk,17.43,8.0178,1
+United States,Nebraska,Omaha,3798.0699999999997,1082.1137999999999,12
+United States,Nevada,Henderson,1888.058,393.044,2
+United States,Nevada,Las Vegas,1834.02,332.4432999999999,8
+United States,Nevada,North Las Vegas,8131.402000000001,2130.8178999999996,6
+United States,Nevada,Reno,644.062,115.05269999999996,3
+United States,Nevada,Sparks,2561.96,228.53600000000012,3
+United States,New Hampshire,Concord,2827.63,787.6270999999998,10
+United States,New Hampshire,Dover,4428.954,905.3631000000001,5
+United States,New Hampshire,Nashua,35.94,13.512599999999999,2
+United States,New Jersey,Atlantic City,23.36,11.68,1
+United States,New Jersey,Bayonne,183.4,79.40299999999999,1
+United States,New Jersey,Belleville,1891.6000000000001,283.64920000000006,4
+United States,New Jersey,Bridgeton,52.410000000000004,3.4415999999999993,1
+United States,New Jersey,Clifton,336.82,98.58839999999998,1
+United States,New Jersey,East Orange,345.47,160.9451,1
+United States,New Jersey,Hackensack,1456.16,451.2547,2
+United States,New Jersey,Lakewood,14852.04,3526.6734999999994,11
+United States,New Jersey,Linden,115.36,49.60480000000001,1
+United States,New Jersey,Morristown,5033.1,1838.2271,5
+United States,New Jersey,New Brunswick,14.77,7.1567,1
+United States,New Jersey,Orange,211.11,66.5698,5
+United States,New Jersey,Passaic,1562.086,356.81860000000006,1
+United States,New Jersey,Paterson,1220.61,494.0438,3
+United States,New Jersey,Perth Amboy,1717.08,633.644,4
+United States,New Jersey,Plainfield,3727.92,879.7872000000001,6
+United States,New Jersey,Vineland,647.966,62.2518,4
+United States,New Jersey,Westfield,519.72,153.17579999999998,4
+United States,New Mexico,Albuquerque,2097.63,597.8696,6
+United States,New Mexico,Carlsbad,292.36,130.8568,4
+United States,New Mexico,Clovis,111.42,11.63519999999999,1
+United States,New Mexico,Farmington,718.72,169.4115,3
+United States,New Mexico,Las Cruces,98.77,43.93939999999999,3
+United States,New Mexico,Rio Rancho,1114.192,119.58779999999994,1
+United States,New Mexico,Santa Fe,100.92,20.68799999999999,2
+United States,New York,Auburn,1384.1580000000001,280.8048,6
+United States,New York,Buffalo,9063.496000000001,992.8790999999997,7
+United States,New York,Freeport,523.33,107.36179999999999,4
+United States,New York,Hempstead,2589.5860000000002,629.0646,4
+United States,New York,Jamestown,4708.79,1285.7715000000003,2
+United States,New York,Lindenhurst,55.48,26.630399999999998,1
+United States,New York,Long Beach,8521.2,1362.5349999999996,22
+United States,New York,Mount Vernon,2119.632,662.5146,5
+United States,New York,New Rochelle,1255.228,368.41099999999994,5
+United States,New York,New York City,247842.171,60197.9713,429
+United States,New York,Niagara Falls,199.842,59.238299999999995,2
+United States,New York,Oceanside,3546.026,593.4694,6
+United States,New York,Rochester,5932.36,1200.4902,17
+United States,New York,Rome,534.8520000000001,154.21380000000002,3
+United States,New York,Troy,1326.556,330.4355,6
+United States,New York,Utica,655.04,188.5596,4
+United States,New York,Watertown,4044.998,907.0071999999997,7
+United States,New York,Yonkers,7657.666,2767.7556999999997,6
+United States,North Carolina,Asheville,1475.376,77.5074,6
+United States,North Carolina,Burlington,10515.624,-5322.838399999999,6
+United States,North Carolina,Cary,505.208,54.03859999999998,3
+United States,North Carolina,Chapel Hill,14.015999999999998,4.7303999999999995,1
+United States,North Carolina,Charlotte,13680.667000000001,-431.2080000000011,23
+United States,North Carolina,Concord,5111.844,-1788.6868000000002,5
+United States,North Carolina,Durham,879.96,116.86989999999997,5
+United States,North Carolina,Fayetteville,3084.67,134.4500999999999,11
+United States,North Carolina,Gastonia,895.06,-14.74360000000003,1
+United States,North Carolina,Goldsboro,34.944,3.0576000000000008,1
+United States,North Carolina,Greensboro,2374.004,-125.41160000000005,7
+United States,North Carolina,Greenville,2117.83,-548.9884,5
+United States,North Carolina,Hickory,40.764,-1.095600000000001,2
+United States,North Carolina,Jacksonville,5579.8550000000005,121.82579999999982,23
+United States,North Carolina,Monroe,1213.064,140.82639999999992,6
+United States,North Carolina,Raleigh,4507.540000000001,472.5939999999998,13
+United States,North Carolina,Thomasville,151.292,33.39389999999998,2
+United States,North Carolina,Wilmington,743.162,172.62959999999995,9
+United States,North Carolina,Wilson,368.73199999999997,-14.336000000000016,3
+United States,North Dakota,Fargo,891.53,216.59069999999997,1
+United States,Ohio,Akron,2729.986,-186.63560000000012,10
+United States,Ohio,Bowling Green,1865.565,149.94489999999982,4
+United States,Ohio,Cincinnati,1517.192,161.18769999999986,11
+United States,Ohio,Cleveland,6346.185,-848.0079000000001,21
+United States,Ohio,Columbus,15664.128999999999,-765.3170999999999,53
+United States,Ohio,Cuyahoga Falls,29.094,-12.5752,3
+United States,Ohio,Dublin,2379.16,-351.3045,5
+United States,Ohio,Elyria,1.8240000000000003,-1.3983999999999996,1
+United States,Ohio,Fairfield,2519.0220000000004,-91.9267000000001,8
+United States,Ohio,Grove City,123.58799999999998,13.195199999999991,1
+United States,Ohio,Hamilton,328.22400000000005,-9.38500000000003,3
+United States,Ohio,Kent,346.302,-11.300700000000006,3
+United States,Ohio,Lakewood,1585.4080000000001,-313.1363000000001,12
+United States,Ohio,Lancaster,8202.625,-7149.618,15
+United States,Ohio,Lorain,2015.111,-632.9229,5
+United States,Ohio,Marion,3003.2740000000003,-546.3884000000003,7
+United States,Ohio,Mason,94.264,-4.235199999999988,1
+United States,Ohio,Medina,2477.722,-1343.0446000000002,3
+United States,Ohio,Mentor,693.13,-123.27420000000001,1
+United States,Ohio,Newark,7950.433,-2260.4385,15
+United States,Ohio,Parma,3879.756,31.061799999999845,4
+United States,Ohio,Springfield,5613.167,-1420.1619999999998,19
+United States,Ohio,Toledo,3042.534,-541.7665000000003,12
+United States,Ohio,Troy,3180.535,-874.5873000000001,8
+United States,Oklahoma,Broken Arrow,2439.53,575.5226,3
+United States,Oklahoma,Edmond,959.5500000000001,243.1039,1
+United States,Oklahoma,Lawton,1057.49,235.50849999999997,2
+United States,Oklahoma,Muskogee,1721.7,442.5966000000001,2
+United States,Oklahoma,Norman,1351.3300000000002,269.5286999999999,2
+United States,Oklahoma,Oklahoma City,6596.82,1580.7606999999998,11
+United States,Oklahoma,Tulsa,5546.17,1501.751,12
+United States,Oregon,Eugene,1465.0320000000002,134.0371999999999,1
+United States,Oregon,Gresham,2133.424,150.86440000000007,4
+United States,Oregon,Hillsboro,87.83800000000001,1.5455000000000023,2
+United States,Oregon,Medford,90.218,19.700899999999994,3
+United States,Oregon,Portland,4051.869,9.757300000000127,15
+United States,Oregon,Redmond,1043.027,-174.44999999999996,4
+United States,Oregon,Salem,1404.6950000000002,-262.33110000000005,9
+United States,Oregon,Springfield,5761.265,-853.3085999999998,15
+United States,Oregon,Tigard,1393.7820000000002,-216.28610000000006,3
+United States,Pennsylvania,Allentown,853.252,-226.4504,2
+United States,Pennsylvania,Altoona,20.451,-1.1835000000000022,1
+United States,Pennsylvania,Bethlehem,1689.634,-1003.0957999999999,2
+United States,Pennsylvania,Chester,1968.4789999999998,48.35779999999997,4
+United States,Pennsylvania,Lancaster,1211.395,-168.88760000000002,8
+United States,Pennsylvania,Philadelphia,105030.681,-13319.558200000003,247
+United States,Pennsylvania,Reading,873.7120000000001,-268.7642,4
+United States,Pennsylvania,York,817.978,-102.16920000000002,2
+United States,Rhode Island,Cranston,3432.176,477.45789999999994,4
+United States,Rhode Island,Providence,15064.51,5420.0734999999995,12
+United States,Rhode Island,Warwick,2426.84,1063.7956,4
+United States,Rhode Island,Woonsocket,195.55,78.6791,3
+United States,South Carolina,Columbia,6144.28,1377.1541,10
+United States,South Carolina,Florence,1064.57,82.95309999999996,4
+United States,South Carolina,Mount Pleasant,545.9399999999999,87.35040000000004,1
+United States,South Carolina,North Charleston,269.49,5.389799999999994,1
+United States,South Carolina,Rock Hill,11.850000000000001,3.7919999999999994,1
+United States,South Carolina,Summerville,406.93999999999994,196.91319999999996,1
+United States,South Dakota,Aberdeen,25.5,6.63,1
+United States,South Dakota,Rapid City,152.64000000000001,44.7684,1
+United States,South Dakota,Sioux Falls,1137.42,343.42990000000003,3
+United States,Tennessee,Bartlett,88.96000000000001,10.007999999999988,1
+United States,Tennessee,Bristol,436.6020000000001,-126.5204,4
+United States,Tennessee,Chattanooga,496.915,-40.6392,5
+United States,Tennessee,Clarksville,2217.73,-1055.3531999999998,3
+United States,Tennessee,Columbia,5162.774,-664.2565999999999,10
+United States,Tennessee,Franklin,948.2280000000001,-92.53600000000003,6
+United States,Tennessee,Hendersonville,16.218000000000004,-10.956599999999998,1
+United States,Tennessee,Jackson,1026.864,176.60530000000003,4
+United States,Tennessee,Johnson City,765.8480000000001,11.856200000000026,3
+United States,Tennessee,Knoxville,3928.1659999999997,-1165.0755000000001,10
+United States,Tennessee,Lebanon,488.896,83.8057,3
+United States,Tennessee,Memphis,5942.341,-1479.0399999999997,14
+United States,Tennessee,Murfreesboro,337.333,15.689099999999991,4
+United States,Tennessee,Nashville,5357.079000000001,-551.9539999999998,14
+United States,Tennessee,Smyrna,848.579,19.371700000000025,4
+United States,Texas,Allen,290.20599999999996,-39.87750000000001,2
+United States,Texas,Amarillo,3773.0627999999997,-387.9682999999999,7
+United States,Texas,Arlington,5847.772,-254.38860000000034,10
+United States,Texas,Austin,6057.982,-20.39380000000046,18
+United States,Texas,Baytown,10.368000000000002,3.6288,1
+United States,Texas,Beaumont,472.116,59.11639999999998,3
+United States,Texas,Bedford,226.256,10.62019999999999,2
+United States,Texas,Brownsville,1292.2268,202.07199999999995,4
+United States,Texas,Bryan,616.656,-213.7116,2
+United States,Texas,Carrollton,2200.646,-470.2139000000002,8
+United States,Texas,Cedar Hill,122.376,42.83159999999999,2
+United States,Texas,College Station,233.058,-53.270399999999995,1
+United States,Texas,Conroe,111.67200000000001,6.979499999999991,1
+United States,Texas,Coppell,135.936,41.4892,2
+United States,Texas,Corpus Christi,220.544,-43.7304,3
+United States,Texas,Dallas,19641.1662,-2564.781300000001,77
+United States,Texas,Deer Park,6.923999999999998,-10.386,1
+United States,Texas,Edinburg,85.908,26.979799999999997,1
+United States,Texas,El Paso,3450.088,-169.10340000000008,9
+United States,Texas,Fort Worth,6602.7064,298.7327,12
+United States,Texas,Frisco,57.504000000000005,-18.801599999999997,2
+United States,Texas,Garland,67.70400000000001,-32.37300000000001,3
+United States,Texas,Grand Prairie,475.628,-91.84100000000007,6
+United States,Texas,Grapevine,41.528000000000006,8.774899999999995,1
+United States,Texas,Haltom City,269.32800000000003,51.955799999999996,2
+United States,Texas,Harlingen,471.404,18.127499999999998,2
+United States,Texas,Houston,64029.310399999995,-9392.456600000005,183
+United States,Texas,Huntsville,6710.6168,-843.4264,10
+United States,Texas,Irving,605.5,-100.51250000000005,5
+United States,Texas,Keller,6.0,2.0999999999999996,1
+United States,Texas,La Porte,30.391999999999996,-32.5272,1
+United States,Texas,Laredo,1024.3400000000001,-54.61390000000001,4
+United States,Texas,League City,875.3679999999999,-31.34989999999995,2
+United States,Texas,Lubbock,592.5640000000001,147.13869999999997,4
+United States,Texas,Mansfield,558.8770000000001,-66.79130000000004,2
+United States,Texas,Mcallen,866.716,-163.87170000000006,4
+United States,Texas,Mesquite,52.147999999999996,-87.62000000000003,3
+United States,Texas,Missouri City,6.369999999999998,-9.555000000000001,1
+United States,Texas,Odessa,960.0919999999999,-75.323,3
+United States,Texas,Pasadena,2477.458,-340.105,9
+United States,Texas,Pearland,494.9960000000001,39.41309999999994,2
+United States,Texas,Pharr,1540.708,-237.55280000000002,2
+United States,Texas,Plano,2545.0186,-289.18539999999996,6
+United States,Texas,Port Arthur,737.0528,105.77600000000005,3
+United States,Texas,Richardson,1288.4640000000004,-24.489300000000128,1
+United States,Texas,Round Rock,4748.032,-1174.5521000000003,2
+United States,Texas,San Angelo,650.636,-58.553200000000004,2
+United States,Texas,San Antonio,21814.055999999997,-7309.365400000004,25
+United States,Texas,San Marcos,108.444,-19.341300000000004,1
+United States,Texas,Texas City,790.972,20.221799999999988,2
+United States,Texas,The Colony,142.16,31.658599999999996,2
+United States,Texas,Tyler,347.20599999999996,-443.7086000000001,2
+United States,Texas,Waco,606.1071999999999,-520.1034000000001,4
+United States,Utah,Draper,263.65,92.72549999999998,2
+United States,Utah,Layton,4.96,2.3312,1
+United States,Utah,Lehi,1516.726,451.6625999999999,2
+United States,Utah,Logan,280.276,46.96319999999999,1
+United States,Utah,Murray,146.318,37.062799999999996,2
+United States,Utah,Orem,2994.0879999999997,514.6334999999999,5
+United States,Utah,Pleasant Grove,2138.178,580.6549000000001,2
+United States,Utah,Provo,2761.2340000000004,388.56739999999996,4
+United States,Utah,Salt Lake City,802.7760000000001,329.26009999999997,5
+United States,Utah,West Jordan,311.85,102.67229999999998,2
+United States,Vermont,Burlington,8724.34,2177.3184,5
+United States,Virginia,Alexandria,5519.569999999999,318.61830000000003,6
+United States,Virginia,Arlington,13822.380000000001,4266.215299999999,20
+United States,Virginia,Charlottesville,67.96,12.232799999999997,1
+United States,Virginia,Chesapeake,5491.820000000001,1182.003,9
+United States,Virginia,Hampton,2722.26,953.8322999999998,5
+United States,Virginia,Harrisonburg,4388.71,889.5238999999998,4
+United States,Virginia,Newport News,3321.9500000000003,1197.0468999999998,5
+United States,Virginia,Richmond,5058.88,1384.2051999999999,12
+United States,Virginia,Salem,1337.59,364.55469999999997,5
+United States,Virginia,Springfield,16628.53,4568.5788999999995,25
+United States,Virginia,Suffolk,1597.9,389.81219999999996,4
+United States,Virginia,Virginia Beach,5752.13,2024.8837,11
+United States,Virginia,Waynesboro,3058.7699999999995,603.3857999999999,3
+United States,Washington,Auburn,4.18,1.5048,1
+United States,Washington,Bellevue,63.83,23.2506,4
+United States,Washington,Bellingham,3790.24,610.5908000000002,2
+United States,Washington,Covington,413.68,115.10940000000001,2
+United States,Washington,Des Moines,3454.438,1250.3433999999997,5
+United States,Washington,Edmonds,2435.632,604.1058,4
+United States,Washington,Kent,1351.254,603.0962999999999,3
+United States,Washington,Longview,119.21000000000001,38.89829999999999,2
+United States,Washington,Marysville,102.18,3.3149999999999986,2
+United States,Washington,Olympia,1020.448,139.6269,3
+United States,Washington,Pasco,2201.112,357.52439999999984,2
+United States,Washington,Redmond,55.230000000000004,20.732199999999995,2
+United States,Washington,Renton,1242.632,185.43240000000003,1
+United States,Washington,Seattle,116252.628,28769.152199999997,203
+United States,Washington,Spokane,2027.918,172.22609999999992,5
+United States,Washington,Vancouver,686.836,75.45459999999999,3
+United States,West Virginia,Wheeling,1209.8239999999998,185.9216,2
+United States,Wisconsin,Appleton,1671.31,554.7662999999998,2
+United States,Wisconsin,Eau Claire,1613.09,419.0322,3
+United States,Wisconsin,Franklin,4774.25,1292.7752,5
+United States,Wisconsin,Green Bay,527.32,228.47640000000007,4
+United States,Wisconsin,Kenosha,3906.73,1028.0728,3
+United States,Wisconsin,La Crosse,830.41,272.0761,2
+United States,Wisconsin,Madison,3530.4300000000003,704.3258000000002,3
+United States,Wisconsin,Milwaukee,11280.93,2759.2408,22
+United States,Wisconsin,Sheboygan,79.74,34.341899999999995,1
+United States,Wisconsin,Superior,1299.7299999999998,514.0822,2
+United States,Wisconsin,Waukesha,54.5,14.169999999999998,1
+United States,Wisconsin,Wausau,317.48,90.4306,1
+United States,Wisconsin,West Allis,250.48000000000002,28.370799999999996,1
+United States,Wyoming,Cheyenne,1603.1360000000002,100.19599999999997,1
